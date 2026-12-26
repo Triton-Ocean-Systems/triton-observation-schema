@@ -40,8 +40,9 @@
           "pattern": "^[a-z0-9][a-z0-9-]{2,63}$"
         },
         "node_type": {
+          "description": "Platform type. Current values include beachnode, waternet, sealink, external, and other. The values oceannode and sailnode are legacy/retired values kept for compatibility.",
           "type": "string",
-          "enum": ["beachnode", "oceannode", "sailnode", "external", "other"]
+          "enum": ["beachnode", "waternet", "sealink", "external", "other", "oceannode", "sailnode"]
         },
         "firmware_version": { "type": "string", "maxLength": 64 },
         "operator": {
