@@ -8,7 +8,9 @@ An open JSON Schema for ocean observation records that carry their own provenanc
 
 Ocean data is hard to trust and hard to combine. Measurements arrive without a clear record of which platform produced them, when and where, which sensor was used, when it was last calibrated, whether it passed quality checks, or how a derived value was computed. This schema makes those facts part of every record.
 
-It is the record format Triton Ocean Systems is designing for data from its BeachNode, OceanNode and SailNode platforms and for the external feeds shown in Triton SEAVANT. We publish it openly so partners, researchers and agencies can read, validate and exchange the same data.
+It is the record format Triton Ocean Systems is designing for [SeaVant](https://triton.blue), its coastal and waterway intelligence platform, and for public agency sources (NOAA, USGS, NWS). Triton hardware on the current roadmap is in development and pre-deployment: WaterNet, BeachNode, and SeaLink, with Node 001 as the first reference prototype. We publish this schema openly so partners, researchers and agencies can read, validate and exchange the same data.
+
+Schema compatibility: legacy `oceannode` and `sailnode` enum values remain accepted for backwards compatibility.
 
 > **Status: draft v0.1.** The format may change before v1.0. Feedback is welcome through issues.
 
@@ -81,4 +83,4 @@ Apache License 2.0. See [LICENSE](LICENSE).
 
 ---
 
-Maintained by [Triton Ocean Systems](https://github.com/Triton-Ocean-Systems).
+Maintained by [Triton Ocean Systems](https://triton.blue).
